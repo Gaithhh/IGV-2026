@@ -1,0 +1,37 @@
+<svg width="240" height="100" viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#1B3A5E" stroke-width="0.4" opacity="0.25"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="100" fill="#0A1628"/>
+  <rect width="240" height="100" fill="url(#grid)"/>
+  
+  <!-- Upper half of globe -->
+  <g transform="translate(120, 25)">
+    <!-- Longitude lines -->
+    <path d="M -30,0 Q -30,-20 0,-30 Q 30,-20 30,0" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.8"/>
+    <path d="M -30,0 Q -30,-10 0,-15 Q 30,-10 30,0" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7"/>
+    <!-- Latitude lines -->
+    <ellipse cx="0" cy="0" rx="30" ry="8" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7"/>
+    <ellipse cx="0" cy="0" rx="30" ry="18" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7"/>
+    <!-- Central meridian -->
+    <line x1="0" y1="-30" x2="0" y2="0" stroke="#FFFFFF" stroke-width="1.2" opacity="0.8"/>
+  </g>
+  
+  <!-- Lower half of globe -->
+  <g transform="translate(120, 75)">
+    <!-- Longitude lines -->
+    <path d="M -30,0 Q -30,20 0,30 Q 30,20 30,0" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.8"/>
+    <path d="M -30,0 Q -30,10 0,15 Q 30,10 30,0" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7"/>
+    <!-- Latitude lines -->
+    <ellipse cx="0" cy="0" rx="30" ry="8" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7"/>
+    <ellipse cx="0" cy="0" rx="30" ry="18" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7"/>
+    <!-- Central meridian -->
+    <line x1="0" y1="0" x2="0" y2="30" stroke="#FFFFFF" stroke-width="1.2" opacity="0.8"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="120" y="52" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.2">INDIRA GLOBAL VENTURES</text>
+</svg>
+

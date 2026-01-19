@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Home",
+    "program": "Program",
+    "cohorts": "Cohorts",
+    "showcase": "Showcase",
+    "about": "About",
+    "contact": "Contact",
+    "apply": "Apply Now"
+  },
+  "home": {
+    "hero": {
+      "title": "Launch real ventures in high school.",
+      "subtitle": "2 weeks of theory. 4–6 weeks of building. One demo day that changes everything.",
+      "apply": "Apply Now",
+      "syllabus": "Download Syllabus"
+    },
+    "pillars": {
+      "learn": {
+        "title": "Learn Fast",
+        "description": "2 weeks of intensive theory covering entrepreneurship fundamentals"
+      },
+      "build": {
+        "title": "Build Real",
+        "description": "4–6 weeks of hands-on implementation building real products"
+      },
+      "showcase": {
+        "title": "Showcase",
+        "description": "Graduation demo day where students pitch their real startups"
+      }
+    }
+  },
+  "program": {
+    "title": "The IGV Program",
+    "description": "IGV compresses real startup experience into 2 weeks of guided learning and 4–6 weeks of creation — all led by students like you.",
+    "modules": {
+      "1": "Entrepreneurial Mindset",
+      "2": "Customer Discovery",
+      "3": "MVP & Lean Testing",
+      "4": "Branding & Marketing",
+      "5": "Finance & Unit Economics",
+      "6": "Pitching & Demo Day"
+    }
+  },
+  "apply": {
+    "title": "Ready to build?",
+    "subtitle": "Apply for the next IGV cohort.",
+    "success": "Thanks for applying! We'll contact you within 72 hours."
+  }
+}
+
+
+
+
